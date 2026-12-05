@@ -1,0 +1,9 @@
+# 临时文件
+/tmp/
+
+# 项目根目录中的课程资料
+/*.pdf
+/*.pptx
+
+# 第三方练习程序，来源记录保留在 SOURCE.txt
+/challenges/ret2text/ret2text

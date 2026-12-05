@@ -1,0 +1,6 @@
+Upstream exercise: CTF Wiki / bamboofox ret2text
+Guide: https://ctf-wiki.org/pwn/linux/user-mode/stackoverflow/x86/basic-rop/#ret2text
+Upstream commit: 047935a8cd4020c78bf84c36e761cf6d19421e1f
+Download: https://raw.githubusercontent.com/ctf-wiki/ctf-challenges/047935a8cd4020c78bf84c36e761cf6d19421e1f/pwn/linux/user-mode/stackoverflow/ret2text/bamboofox-ret2text/ret2text
+SHA256: edf54bc12bb24c98527541034f447569b432e49433f386ec066b9c8b9435e2c5
+The exercise binary is preserved unchanged.
