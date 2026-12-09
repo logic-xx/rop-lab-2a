@@ -1,0 +1,8 @@
+Technique: CTF Wiki Advanced ROP / ret2dlresolve
+Article: https://ctf-wiki.org/pwn/linux/user-mode/stackoverflow/x86/advanced-rop/ret2dlresolve/
+Challenge: XDCTF 2015 pwn200, 32-bit Partial RELRO sample
+Repository: https://github.com/ctf-wiki/ctf-challenges
+Upstream commit: 18d67d158d0729fca20597723c763f475f7968cd
+Path: pwn/linux/user-mode/stackoverflow/ret2dlresolve/2015-xdctf-pwn200/32/partial-relro/main_partial_relro_32
+SHA256: 2C03C67DAA4D9059640193F0FB90076F688A40139C2AA098D15715F471AA849A
+The exercise binary is preserved unchanged locally and ignored by Git.

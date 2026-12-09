@@ -63,6 +63,15 @@ Maybe I will tell you next time!
 
 在本目录的 `exploit.py` 中，脚本使用 112 字节填充并把返回位置指向 `0x0804863a`，随后通过 pwntools 启动本地样本并进入交互模式。用户运行脚本后，在交互会话中执行 `echo RET2TEXT_OK`，终端返回 `RET2TEXT_OK`，再输入 `exit` 结束会话。该结果确认本地样本的控制流进入了 `/bin/sh`，本题 `ret2text` 复现成功。
 
+## 截图证据
+
+以下终端截图保存在 `docs/images/`，可用于课程总报告：
+
+- ![程序保护信息和关键反汇编](../../docs/images/ret2text-01-protections-and-disassembly.png)
+- ![GDB 偏移测量和返回地址覆盖](../../docs/images/ret2text-02-gdb-offset-and-overwrite.png)
+- ![本地 shell 交互成功](../../docs/images/ret2text-03-successful-shell.png)
+- ![目标字符串为 /bin/sh](../../docs/images/ret2text-04-bin-sh-string.png)
+
 ## 当前结论与后续工作
 
 已完成环境检查、静态分析、偏移测量、普通输入下的函数返回观察、返回地址覆盖验证，以及跳转到程序已有代码后进入 shell 的本地复现。报告还需补充整理后的关键截图，并纳入课程总报告。

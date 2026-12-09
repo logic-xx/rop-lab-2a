@@ -1,0 +1,6 @@
+Upstream exercise: CTF Wiki / bamboofox-ret2syscall
+Repository: https://github.com/ctf-wiki/ctf-challenges
+Upstream commit: 18d67d158d0729fca20597723c763f475f7968cd
+Path: pwn/linux/user-mode/stackoverflow/ret2syscall/bamboofox-ret2syscall/rop
+SHA256: D0886C2165237B999C74266DAE44EEB1E206C7F4DEEB25687B20E95B830D86FE
+The exercise binary is preserved unchanged locally and ignored by Git.

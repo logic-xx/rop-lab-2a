@@ -1,0 +1,8 @@
+Upstream exercise: CTF Wiki / ret2libc3
+Repository: https://github.com/ctf-wiki/ctf-challenges
+Upstream commit: 18d67d158d0729fca20597723c763f475f7968cd
+Binary path: pwn/linux/user-mode/stackoverflow/ret2libc/ret2libc3/ret2libc3
+Bundled libc path: pwn/linux/user-mode/stackoverflow/ret2libc/ret2libc3/libc.so
+Binary SHA256: F3683777AAE2EB2851F94ABD00EBFB9DEF8EADAEAC93FBAFB06CBEB274003814
+libc SHA256: E57FA6BF382A5C8D20895A434317F3F6767E7F5B6485BC47970BD9A1CC5D471D
+Both binaries are preserved unchanged locally and ignored by Git.

@@ -1,0 +1,6 @@
+Upstream exercise: CTF Wiki / ret2shellcode
+Repository: https://github.com/ctf-wiki/ctf-challenges
+Upstream commit: 18d67d158d0729fca20597723c763f475f7968cd
+Path: pwn/linux/user-mode/stackoverflow/ret2shellcode/ret2shellcode-example/ret2shellcode
+SHA256: EF0B9645C0C5609D88865F831BF2DEEB3AB96348EF48FE369F14C8725B17152D
+The exercise binary is preserved unchanged locally and ignored by Git.

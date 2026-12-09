@@ -7,3 +7,11 @@
 
 # 第三方练习程序，来源记录保留在 SOURCE.txt
 /challenges/ret2text/ret2text
+/challenges/ret2shellcode/ret2shellcode
+/challenges/ret2syscall/rop
+/challenges/ret2libc1/ret2libc1
+/challenges/ret2libc2/ret2libc2
+/challenges/ret2libc3/ret2libc3
+/challenges/ret2libc3/libc.so
+/challenges/ret2libc3/libc.so.6
+/challenges/advanced-ret2dlresolve/main_partial_relro_32

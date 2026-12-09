@@ -1,0 +1,6 @@
+Upstream exercise: CTF Wiki / ret2libc2
+Repository: https://github.com/ctf-wiki/ctf-challenges
+Upstream commit: 18d67d158d0729fca20597723c763f475f7968cd
+Path: pwn/linux/user-mode/stackoverflow/ret2libc/ret2libc2/ret2libc2
+SHA256: DBAD0D8698945060F287B6FFC685C6BB9802A6DA04064E22AF94771FAD08B238
+The exercise binary is preserved unchanged locally and ignored by Git.
